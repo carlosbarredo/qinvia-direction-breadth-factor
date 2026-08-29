@@ -1,0 +1,10 @@
+ipykernel>=6.0
+ipython>=8.0
+jupyter>=1.0
+matplotlib>=3.8
+nbclient>=0.10
+nbconvert>=7.16
+nbformat>=5.10
+numpy>=1.24
+pandas>=2.0
+

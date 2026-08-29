@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qinvia-direction-breadth-factor"
+version = "0.1.0"
+description = "Signed direction and effective magnitude breadth diagnostics for periodic trading PnLs"
+readme = "readme.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Carlos Barredo Lago" },
+]
+dependencies = [
+  "numpy>=1.24",
+]
+keywords = [
+  "quantitative-finance",
+  "performance-metrics",
+  "direction-breadth-factor",
+  "pnl",
+  "trading",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Office/Business :: Financial :: Investment",
+  "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.urls]
+Homepage = "https://qinvia.com/research/direction-breadth-factor"
+Spanish = "https://qinvia.com/es/research/direction-breadth-factor"
+Repository = "https://github.com/carlosbarredo/qinvia-direction-breadth-factor"
+Issues = "https://github.com/carlosbarredo/qinvia-direction-breadth-factor/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+

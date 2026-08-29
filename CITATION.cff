@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this technical note or implementation, please cite this repository."
+title: "Direction–Breadth Factor (DBF): direction and breadth of the outcome"
+type: software
+authors:
+  - family-names: "Barredo Lago"
+    given-names: "Carlos"
+version: 0.1.0
+date-released: 2026-08-29
+repository-code: "https://github.com/carlosbarredo/qinvia-direction-breadth-factor"
+url: "https://qinvia.com/research/direction-breadth-factor"
+abstract: >-
+  A bilingual, reproducible Technical/Discovery Note and Python reference
+  implementation of the signed Direction–Breadth Factor. DBF is an
+  experimental historical descriptor, not a forecast or a universal
+  risk-adjusted performance measure.
+keywords:
+  - quantitative finance
+  - performance measurement
+  - direction breadth factor
+  - pnl concentration
+  - trading strategies
+
