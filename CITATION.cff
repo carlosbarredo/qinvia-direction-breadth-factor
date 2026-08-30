@@ -10,6 +10,10 @@ version: 0.1.1
 date-released: 2026-08-30
 repository-code: "https://github.com/carlosbarredo/qinvia-direction-breadth-factor"
 url: "https://qinvia.com/research/direction-breadth-factor"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.22179928"
+    description: "Archived release v0.1.1"
 abstract: >-
   A bilingual, reproducible Technical/Discovery Note and Python reference
   implementation of the signed Direction–Breadth Factor. DBF is an

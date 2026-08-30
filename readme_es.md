@@ -16,6 +16,8 @@ un ranking universal.
 
 > Technical/Discovery Note 0.1 · Documento no revisado por pares.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22179928.svg)](https://doi.org/10.5281/zenodo.22179928)
+
 ## Definición
 
 Para log-retornos periódicos `r_t` y `N` observaciones:
@@ -112,7 +114,11 @@ Los notebooks requieren también los paquetes de
 
 ## Citación
 
-Los metadatos están en [`CITATION.cff`](CITATION.cff).
+Los metadatos están en [`CITATION.cff`](CITATION.cff). Para citar la versión
+`v0.1.1`, debe usarse
+[10.5281/zenodo.22179928](https://doi.org/10.5281/zenodo.22179928). El DOI de
+concepto [10.5281/zenodo.22179927](https://doi.org/10.5281/zenodo.22179927)
+agrupa la familia completa de versiones.
 
 ## Licencias
 

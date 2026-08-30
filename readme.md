@@ -15,6 +15,8 @@ with CAGR and path-aware risk measures—not as a universal ranking statistic.
 
 > Technical/Discovery Note 0.1 · Not peer reviewed.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22179928.svg)](https://doi.org/10.5281/zenodo.22179928)
+
 ## Definition
 
 For periodic log returns `r_t` and `N` observations:
@@ -111,7 +113,11 @@ The notebooks require the additional packages listed in
 
 ## Citation
 
-Citation metadata is available in [`CITATION.cff`](CITATION.cff).
+Citation metadata is available in [`CITATION.cff`](CITATION.cff). Cite release
+`v0.1.1` using [10.5281/zenodo.22179928](https://doi.org/10.5281/zenodo.22179928).
+The concept DOI
+[10.5281/zenodo.22179927](https://doi.org/10.5281/zenodo.22179927) resolves the
+complete version family.
 
 ## Licensing
 
