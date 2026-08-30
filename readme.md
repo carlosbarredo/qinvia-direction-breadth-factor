@@ -111,7 +111,13 @@ The notebooks require the additional packages listed in
 
 ## Citation
 
-Citation metadata is available in [`CITATION.cff`](CITATION.cff). No software
-or documentation license has been selected yet; public visibility should not
-be interpreted as an automatic grant of reuse rights.
+Citation metadata is available in [`CITATION.cff`](CITATION.cff).
+
+## Licensing
+
+The reference software in `src/` and `tests/` is licensed under the
+[MIT License](licenses/mit.txt). The README files, changelog, citation metadata,
+notebooks, and HTML reports are licensed under
+[CC BY 4.0](licenses/cc_by_4_0.txt). The exact scope is defined in the root
+[`LICENSE`](LICENSE) file.
 

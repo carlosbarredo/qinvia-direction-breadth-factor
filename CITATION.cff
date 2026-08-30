@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this technical note or implementation, please cite this repository."
 title: "Direction–Breadth Factor (DBF): direction and breadth of the outcome"
 type: software
+license: MIT
 authors:
   - family-names: "Barredo Lago"
     given-names: "Carlos"

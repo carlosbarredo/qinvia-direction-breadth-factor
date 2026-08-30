@@ -1,0 +1,26 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+================================================================
+
+The documentation and research materials identified in the repository's root
+`LICENSE` file are licensed under the Creative Commons Attribution 4.0
+International License.
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided that you give appropriate credit, provide a link to the
+license, and indicate whether changes were made. You may not apply legal terms
+or technological measures that legally restrict others from doing anything
+the license permits.
+
+Suggested attribution:
+
+  Carlos Barredo Lago, "Direction–Breadth Factor (DBF): direction and breadth
+  of the outcome", QINVIA Technical/Discovery Note 0.1, 2026,
+  https://github.com/carlosbarredo/qinvia-direction-breadth-factor
+
+When a DOI is available, it should be preferred in the citation.
+
+License summary:
+https://creativecommons.org/licenses/by/4.0/
+
+Full legal code:
+https://creativecommons.org/licenses/by/4.0/legalcode

@@ -7,6 +7,9 @@
 - Documents the continuous extension of the Sharpe–J–DBF identity at that
   boundary.
 - Unifies the public label as Technical/Discovery Note 0.1.
+- Declares MIT licensing for the reference software and CC BY 4.0 licensing
+  for the documentation and research materials.
+- Adds release metadata suitable for archival through Zenodo.
 
 ## 0.1.0 — 2026-08-29
 

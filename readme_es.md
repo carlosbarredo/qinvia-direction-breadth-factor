@@ -112,8 +112,13 @@ Los notebooks requieren también los paquetes de
 
 ## Citación
 
-Los metadatos están en [`CITATION.cff`](CITATION.cff). Todavía no se ha
-seleccionado una licencia para el software o la documentación; hacer público el
-repositorio no debe interpretarse como una concesión automática de derechos de
-reutilización.
+Los metadatos están en [`CITATION.cff`](CITATION.cff).
+
+## Licencias
+
+El software de referencia de `src/` y `tests/` se publica bajo la
+[licencia MIT](licenses/mit.txt). Los archivos README, el changelog, los
+metadatos de citación, los notebooks y los informes HTML se publican bajo
+[CC BY 4.0](licenses/cc_by_4_0.txt). El alcance exacto se define en el archivo
+raíz [`LICENSE`](LICENSE).
 

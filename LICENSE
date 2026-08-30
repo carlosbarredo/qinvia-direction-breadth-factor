@@ -1,0 +1,19 @@
+Direction–Breadth Factor licensing
+==================================
+
+Copyright (c) 2026 Carlos Barredo Lago
+
+This repository uses two licenses, according to the type of material:
+
+1. Software
+   The source code in `src/` and the automated tests in `tests/` are licensed
+   under the MIT License. See `licenses/mit.txt`.
+
+2. Documentation and research materials
+   The README files, `changelog.md`, `CITATION.cff`, and the contents of
+   `docs/` and `notebooks/` are licensed under the Creative Commons
+   Attribution 4.0 International License (CC BY 4.0). See
+   `licenses/cc_by_4_0.txt`.
+
+Third-party names, citations, and materials remain subject to their respective
+rights and licenses. No trademark rights are granted.
