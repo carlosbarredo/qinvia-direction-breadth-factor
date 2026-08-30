@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "qinvia-direction-breadth-factor"
-version = "0.1.0"
+version = "0.1.1"
 description = "Signed direction and effective magnitude breadth diagnostics for periodic trading PnLs"
 readme = "readme.md"
 requires-python = ">=3.10"

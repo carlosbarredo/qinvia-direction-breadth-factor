@@ -28,7 +28,7 @@ table{font-size:.87rem!important;border-collapse:separate!important;border-spaci
 <div class="qinvia-eyebrow">RESEARCH NOTEBOOK · PERFORMANCE MEASUREMENT</div>
 <h1>DBF: direction and breadth of the outcome</h1>
 <p class="qinvia-subtitle">A technical note on directional coherence, cancellation, and the effective breadth of contributions.</p>
-<div class="qinvia-meta"><span>Technical Note 0.1</span><span>EN edition</span><span>Not peer reviewed</span><span>Reproducible notebook</span><span>Controlled synthetic data</span><span>Carlos Barredo Lago</span><span>Revision · 29/08/2026</span></div>
+<div class="qinvia-meta"><span>Technical/Discovery Note 0.1</span><span>EN edition</span><span>Not peer reviewed</span><span>Reproducible notebook</span><span>Controlled synthetic data</span><span>Carlos Barredo Lago</span><span>Revision · 30/08/2026</span></div>
 </header><nav class="report-nav"><div class="nav-inner"><a href="#resumen">Summary</a><a href="#intuicion">Intuition</a><a href="#formula">Formula</a><a href="#anatomia">Anatomy</a><a href="#laboratorio">Laboratory</a><a href="#orden">Order</a><a href="#severidad">Severity</a><a href="#frecuencia">Frequency</a><a href="#comparacion">Comparison</a><a href="#usos">Uses</a><a href="#python">Python</a><a href="#limites">Limits</a><a href="#referencias">References</a><a href="dbf_direction_breadth_factor_es.html">ES</a><a href="dbf_direction_breadth_factor_en.html">EN</a></div></nav><div class="report-shell"><main>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a3fdce69">
 <div class="jp-Cell-inputWrapper" tabindex="0">
@@ -143,7 +143,7 @@ table{font-size:.87rem!important;border-collapse:separate!important;border-spaci
 <span class="k">def</span><span class="w"> </span><span class="nf">sharpe</span><span class="p">(</span><span class="n">log_returns</span><span class="p">):</span>
     <span class="n">r</span> <span class="o">=</span> <span class="n">validate_returns</span><span class="p">(</span><span class="n">log_returns</span><span class="p">)</span>
     <span class="n">volatility</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">std</span><span class="p">(</span><span class="n">r</span><span class="p">,</span> <span class="n">ddof</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
-    <span class="k">if</span> <span class="n">volatility</span> <span class="o">==</span> <span class="mf">0.0</span><span class="p">:</span>
+    <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">ptp</span><span class="p">(</span><span class="n">r</span><span class="p">)</span> <span class="o">==</span> <span class="mf">0.0</span><span class="p">:</span>
         <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">sign</span><span class="p">(</span><span class="n">r</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">inf</span> <span class="k">if</span> <span class="n">r</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="o">!=</span> <span class="mf">0.0</span> <span class="k">else</span> <span class="mf">0.0</span>
     <span class="k">return</span> <span class="nb">float</span><span class="p">(</span><span class="n">r</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="o">/</span> <span class="n">volatility</span><span class="p">)</span>
 
@@ -235,7 +235,7 @@ table{font-size:.87rem!important;border-collapse:separate!important;border-spaci
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="resumen"></a></p>
 <h2 id="Executive-summary">Executive summary<a class="anchor-link" href="#Executive-summary">¶</a></h2><p><strong>Direction–Breadth Factor (DBF)</strong> is a compact way to describe two properties of a series of periodic outcomes: the direction of the net result and the extent to which that result is distributed across observations. It does not measure total risk, path quality, or future returns.</p>
-<div class="status-strip"><span>EXPERIMENTAL NOTE · NOT PEER REVIEWED</span><span>Descriptor, not recommendation</span><span>No hyperparameters</span><span>Signed range [−1, 1]</span><span>Order-invariant</span></div>
+<div class="status-strip"><span>TECHNICAL/DISCOVERY NOTE 0.1 · NOT PEER REVIEWED</span><span>Descriptor, not recommendation</span><span>No hyperparameters</span><span>Signed range [−1, 1]</span><span>Order-invariant</span></div>
 <p>The recommended output is not a standalone number, but the vector <strong><code>(CAGR, D±, J, DBF±)</code></strong>. CAGR preserves economic severity; <code>D±</code> shows direction and cancellation; <code>J</code> shows breadth; <code>DBF±</code> provides a signed summary. This separation avoids asking one metric to answer incompatible questions.</p>
 </div>
 </div>
@@ -424,6 +424,7 @@ table{font-size:.87rem!important;border-collapse:separate!important;border-spaci
 <div class="formula">S = mean(r) / √mean[(r−mean(r))²]</div>
 <p>the following exact identity holds:</p>
 <div class="formula">DBF± = √J · S/√(1+S²)</div>
+<p><strong>Zero-variance boundary.</strong> Sharpe is undefined when variance is exactly zero; the smooth deterministic curve is therefore displayed as <code>∞</code>, not as a finite ratio. The identity extends to this boundary by continuity as variance tends to zero.</p>
 <p>This forces a restrained interpretation: <strong>holding <code>J</code> fixed, DBF is a bounded monotonic transformation of Sharpe</strong>. Compressing Sharpe creates no new information. Any potential incremental content resides in <code>J</code>, and its economic usefulness still requires out-of-sample validation.</p>
 <p>The unsigned version previously published as the <em>Coherence Factor</em> satisfies <code>CF=|DBF±|</code>. DBF preserves sign inside direction itself, without adding a penalty branch or a hyperparameter <code>η</code>.</p>
 </div>
@@ -492,7 +493,7 @@ table{font-size:.87rem!important;border-collapse:separate!important;border-spaci
 <td class="data row0 col0" id="T_4e0ed_row0_col0">1.0000</td>
 <td class="data row0 col1" id="T_4e0ed_row0_col1">1.0000</td>
 <td class="data row0 col2" id="T_4e0ed_row0_col2">1.0000</td>
-<td class="data row0 col3" id="T_4e0ed_row0_col3">6673093447020599.0000</td>
+<td class="data row0 col3" id="T_4e0ed_row0_col3">∞</td>
 <td class="data row0 col4" id="T_4e0ed_row0_col4">1.0000</td>
 <td class="data row0 col5" id="T_4e0ed_row0_col5">0.0e+00</td>
 </tr>
@@ -667,7 +668,7 @@ table{font-size:.87rem!important;border-collapse:separate!important;border-spaci
 <tr>
 <th class="row_heading level0 row0" id="T_c3998_level0_row0">Smooth</th>
 <td class="data row0 col0" id="T_c3998_row0_col0">20.00%</td>
-<td class="data row0 col1" id="T_c3998_row0_col1">105932074417867680.00</td>
+<td class="data row0 col1" id="T_c3998_row0_col1">∞</td>
 <td class="data row0 col2" id="T_c3998_row0_col2">—</td>
 <td class="data row0 col3" id="T_c3998_row0_col3">0.00%</td>
 <td class="data row0 col4" id="T_c3998_row0_col4">0.00%</td>

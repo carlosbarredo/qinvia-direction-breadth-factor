@@ -43,6 +43,11 @@ A igualdad de `J`, DBF es una transformación monótona y acotada de Sharpe.
 Cualquier contenido incremental potencial reside en `J` y todavía no ha sido
 validado fuera de muestra.
 
+Cuando la varianza periódica es exactamente cero, Sharpe no está definido. Las
+curvas deterministas unidireccionales se muestran como `∞`, y la identidad
+Sharpe–J–DBF se interpreta en ese límite por continuidad cuando la varianza
+tiende a cero.
+
 ## Python
 
 ```python

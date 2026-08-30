@@ -42,6 +42,10 @@ Holding `J` fixed, DBF is therefore a bounded monotonic transformation of
 Sharpe. Any potential incremental content resides in `J` and has not yet been
 validated out of sample.
 
+When periodic variance is exactly zero, Sharpe is undefined. Deterministic
+one-direction curves are displayed as `∞`, and the Sharpe–J–DBF identity is
+interpreted at that boundary by continuity as variance tends to zero.
+
 ## Python
 
 ```python

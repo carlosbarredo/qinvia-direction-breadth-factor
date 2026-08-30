@@ -5,8 +5,8 @@ type: software
 authors:
   - family-names: "Barredo Lago"
     given-names: "Carlos"
-version: 0.1.0
-date-released: 2026-08-29
+version: 0.1.1
+date-released: 2026-08-30
 repository-code: "https://github.com/carlosbarredo/qinvia-direction-breadth-factor"
 url: "https://qinvia.com/research/direction-breadth-factor"
 abstract: >-

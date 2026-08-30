@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.1 — 2026-08-30
+
+- Treats exactly zero periodic variance as an undefined Sharpe boundary and
+  displays deterministic one-direction cases as `∞`.
+- Documents the continuous extension of the Sharpe–J–DBF identity at that
+  boundary.
+- Unifies the public label as Technical/Discovery Note 0.1.
+
 ## 0.1.0 — 2026-08-29
 
 - Introduces the signed Direction–Breadth Factor formulation.
