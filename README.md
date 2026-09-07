@@ -7,9 +7,7 @@ with CAGR and path-aware risk measures—not as a universal ranking statistic.
 
 [Read on QINVIA](https://qinvia.com/research/direction-breadth-factor) ·
 [Leer en QINVIA](https://qinvia.com/es/research/direction-breadth-factor) ·
-[Versión en español](readme_es.md) ·
-[English report](docs/dbf_direction_breadth_factor_en.html) ·
-[Spanish report](docs/dbf_direction_breadth_factor_es.html) ·
+[Versión en español](README_ES.md) ·
 [English notebook](notebooks/dbf_direction_breadth_factor_en.ipynb) ·
 [Spanish notebook](notebooks/dbf_direction_breadth_factor_es.ipynb)
 
@@ -95,7 +93,6 @@ joint interpretation.
 ## Repository layout
 
 ```text
-docs/          Bilingual self-contained HTML reports
 notebooks/     Executed reproducible notebooks
 src/           Minimal Python reference implementation
 tests/         Algebraic and boundary-condition tests
@@ -123,7 +120,11 @@ complete version family.
 
 The reference software in `src/` and `tests/` is licensed under the
 [MIT License](licenses/mit.txt). The README files, changelog, citation metadata,
-notebooks, and HTML reports are licensed under
+and notebooks are licensed under
 [CC BY 4.0](licenses/cc_by_4_0.txt). The exact scope is defined in the root
 [`LICENSE`](LICENSE) file.
+
+GitHub is the technical record for code, notebooks, tests, and citation
+metadata. The long-form editorial editions live on Qinvia. Automated cloud
+workflows are intentionally not used; maintainers run verification locally.
 

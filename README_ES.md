@@ -8,9 +8,7 @@ un ranking universal.
 
 [Leer en QINVIA](https://qinvia.com/es/research/direction-breadth-factor) ·
 [Read on QINVIA](https://qinvia.com/research/direction-breadth-factor) ·
-[English version](readme.md) ·
-[Informe en español](docs/dbf_direction_breadth_factor_es.html) ·
-[Informe en inglés](docs/dbf_direction_breadth_factor_en.html) ·
+[English version](README.md) ·
 [Notebook en español](notebooks/dbf_direction_breadth_factor_es.ipynb) ·
 [Notebook en inglés](notebooks/dbf_direction_breadth_factor_en.ipynb)
 
@@ -96,7 +94,6 @@ la síntesis firmada, su nomenclatura, implementación e interpretación conjunt
 ## Estructura
 
 ```text
-docs/          Informes HTML bilingües y autocontenidos
 notebooks/     Notebooks ejecutados y reproducibles
 src/           Implementación Python mínima de referencia
 tests/         Tests algebraicos y de condiciones límite
@@ -124,7 +121,11 @@ agrupa la familia completa de versiones.
 
 El software de referencia de `src/` y `tests/` se publica bajo la
 [licencia MIT](licenses/mit.txt). Los archivos README, el changelog, los
-metadatos de citación, los notebooks y los informes HTML se publican bajo
+metadatos de citación y los notebooks se publican bajo
 [CC BY 4.0](licenses/cc_by_4_0.txt). El alcance exacto se define en el archivo
 raíz [`LICENSE`](LICENSE).
+
+GitHub conserva el registro técnico: código, notebooks, tests y metadatos de
+citación. Las ediciones editoriales extensas viven en Qinvia. No se utilizan
+workflows cloud automáticos; la verificación se ejecuta localmente.
 

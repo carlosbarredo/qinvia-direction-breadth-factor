@@ -10,7 +10,7 @@ This repository uses two licenses, according to the type of material:
    under the MIT License. See `licenses/mit.txt`.
 
 2. Documentation and research materials
-   The README files, `changelog.md`, `CITATION.cff`, and the contents of
+   The README files, `CHANGELOG.md`, `CITATION.cff`, and the contents of
    `docs/` and `notebooks/` are licensed under the Creative Commons
    Attribution 4.0 International License (CC BY 4.0). See
    `licenses/cc_by_4_0.txt`.

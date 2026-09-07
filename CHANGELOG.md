@@ -16,7 +16,7 @@
 
 - Introduces the signed Direction–Breadth Factor formulation.
 - Documents the exact Sharpe–J–DBF identity.
-- Publishes English and Spanish notebooks and self-contained HTML reports.
+- Publishes English and Spanish reproducible notebooks; long-form editorial editions live on Qinvia.
 - Adds a minimal Python implementation and algebraic boundary tests.
 - States order, severity, frequency, and zero-padding limitations explicitly.
 
