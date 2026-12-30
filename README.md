@@ -90,6 +90,8 @@ manipulation-proof, or is novel in its underlying components. The documented
 contribution is the signed synthesis, its terminology, implementation, and
 joint interpretation.
 
+Nothing in this repository is investment advice.
+
 ## Repository layout
 
 ```text

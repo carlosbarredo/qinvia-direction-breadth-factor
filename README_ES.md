@@ -91,6 +91,8 @@ No se afirma que DBF sustituya Sharpe, prediga retornos, sea inmune a
 manipulación o sea novedoso en sus componentes. La contribución documentada es
 la síntesis firmada, su nomenclatura, implementación e interpretación conjunta.
 
+Nada de lo aquí publicado constituye asesoramiento de inversión.
+
 ## Estructura
 
 ```text
